@@ -80,7 +80,7 @@ public class CombatHandler {
 
                     // Play sound
                     player.level().playSound(null, player.getX(), player.getY(), player.getZ(),
-                            SoundEvents.MACE_SMASH, SoundSource.PLAYERS, 1.0F, 1.0F);
+                            SoundEvents.PLAYER_ATTACK_KNOCKBACK, SoundSource.PLAYERS, 1.0F, 1.0F);
 
                     FALL_DISTANCE.remove(player.getUUID());
                     LAST_SMASH_TIME.put(player.getUUID(), System.currentTimeMillis());

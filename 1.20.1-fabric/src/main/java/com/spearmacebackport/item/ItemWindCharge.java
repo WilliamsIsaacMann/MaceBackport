@@ -11,6 +11,9 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 
 public class ItemWindCharge extends Item {
+    public ItemWindCharge() {
+        super(new Item.Properties().stacksTo(64));
+    }
     public ItemWindCharge(Properties properties) {
         super(properties.stacksTo(64));
     }
@@ -23,7 +26,7 @@ public class ItemWindCharge extends Item {
             charge.shootFromRotation(player, player.getXRot(), player.getYRot(), 0.0F, 1.5F, 1.0F);
             level.addFreshEntity(charge);
             level.playSound(null, player.getX(), player.getY(), player.getZ(),
-                    SoundEvents.WIND_CHARGE_THROW, SoundSource.NEUTRAL, 0.5F, 0.4F / (level.random.nextFloat() * 0.4F + 0.8F));
+                    SoundEvents.ARROW_SHOOT, SoundSource.NEUTRAL, 0.5F, 0.4F / (level.random.nextFloat() * 0.4F + 0.8F));
         }
         if (!player.getAbilities().instabuild) {
             stack.shrink(1);

@@ -9,8 +9,8 @@ import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 
 public class ModItems {
-    public static final Item MACE = new ItemMace(new Item.Properties().durability(500));
-    public static final Item WIND_CHARGE = new ItemWindCharge(new Item.Properties().stacksTo(64));
+    public static final Item MACE = new ItemMace();
+    public static final Item WIND_CHARGE = new ItemWindCharge();
     public static final Item BREEZE_ROD = new Item(new Item.Properties().stacksTo(64));
 
     public static void register() {

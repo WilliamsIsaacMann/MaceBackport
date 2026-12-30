@@ -7,6 +7,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 
 import java.util.UUID;
+import com.google.common.collect.Multimap;
 
 public class ItemMace extends Item {
     public static final double BASE_DAMAGE = 6.0D;
@@ -17,11 +18,6 @@ public class ItemMace extends Item {
 
     public ItemMace() {
         super(new Item.Properties().durability(500));
-    }
-
-    @Override
-    public net.minecraft.world.item.Item.Properties properties() {
-        return super.properties();
     }
 
     public Multimap<net.minecraft.world.entity.ai.attributes.Attribute, AttributeModifier> getDefaultAttributeModifiers(EquipmentSlot slot) {
