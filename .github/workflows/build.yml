@@ -29,3 +29,9 @@ jobs:
       - name: Build
         working-directory: ${{ matrix.variant }}
         run: ./gradlew build --offline 2>&1 || ./gradlew build
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: macebackport-build-${{ matrix.variant }}
+          path: ${{ matrix.variant }}/build/libs/*.jar
+          if-no-files-found: warn
