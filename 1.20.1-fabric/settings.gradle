@@ -6,4 +6,4 @@ pluginManagement {
   mavenCentral(); gradlePluginPortal()
  }
 }
-rootProject.name = 'rainlonger-1.20.1-fabric'
+rootProject.name = 'macebackport-1.20.1-fabric'
