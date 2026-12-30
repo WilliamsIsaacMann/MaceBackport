@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="macebackport"
+version="2.0.0"
+displayName="Mace Backport"
+authors="Itamio"
+description='''Backports the modern Mace (smash attacks, Density/Breach/Wind Burst) and Wind Charges to Minecraft 1.20.1. Unofficial port by Itamio.'''
+
+[[dependencies.macebackport]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.macebackport]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

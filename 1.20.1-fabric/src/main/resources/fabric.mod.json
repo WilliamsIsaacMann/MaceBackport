@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "macebackport",
+  "version": "${version}",
+  "name": "Mace Backport",
+  "description": "Backports the modern Mace (smash attacks, Density/Breach/Wind Burst) and Wind Charges to Minecraft 1.20.1. Unofficial port by Itamio.",
+  "authors": [
+    "Itamio"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.spearmacebackport.MaceBackportMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "fabric-api": "*",
+    "minecraft": "~1.20.1",
+    "java": ">=17"
+  },
+  "icon": "icon.png"
+}
