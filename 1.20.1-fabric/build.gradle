@@ -1,5 +1,8 @@
 
-plugins { id 'net.fabricmc.fabric-loom-remap' version "${loom_version}" }
+plugins {
+	id 'fabric-loom' version '1.6.12'
+	id 'maven-publish'
+}
 
 version = project.mod_version
 group = project.maven_group
