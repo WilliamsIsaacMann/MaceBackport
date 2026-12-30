@@ -18,7 +18,7 @@ public class ModItems {
         Registry.register(BuiltInRegistries.ITEM, new ResourceLocation(MaceBackportMod.MOD_ID, "wind_charge"), WIND_CHARGE);
         Registry.register(BuiltInRegistries.ITEM, new ResourceLocation(MaceBackportMod.MOD_ID, "breeze_rod"), BREEZE_ROD);
         ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.COMBAT).register(entries -> entries.accept(MACE));
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.MISC).register(entries -> {
+        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES).register(entries -> {
             entries.accept(WIND_CHARGE);
             entries.accept(BREEZE_ROD);
         });
